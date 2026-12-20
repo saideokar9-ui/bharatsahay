@@ -3,7 +3,7 @@ import { getAllSchemes, getUniqueStates, getUniqueCategories } from "@/lib/schem
 
 export const dynamic = "force-static";
 
-const BASE_URL = "https://mahasahay.vercel.app";
+const BASE_URL = "https://bharatsahay.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

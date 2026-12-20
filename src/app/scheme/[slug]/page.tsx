@@ -33,7 +33,7 @@ export async function generateMetadata({
       scheme.subtitle ||
       `Check benefits, eligibility, ministry details, and the official portal link for ${scheme.title} (${location}).`,
     alternates: {
-      canonical: `https://mahasahay.vercel.app/scheme/${slug}`,
+      canonical: `https://bharatsahay.vercel.app/scheme/${slug}`,
     },
   };
 }
@@ -58,7 +58,7 @@ export default async function SchemeDetailPage({
       "@type": "GovernmentOrganization",
       name: scheme.ministry || "Government of India",
     },
-    url: `https://mahasahay.vercel.app/scheme/${scheme.slug}`,
+    url: `https://bharatsahay.vercel.app/scheme/${scheme.slug}`,
   };
 
   return (

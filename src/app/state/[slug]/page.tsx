@@ -22,7 +22,7 @@ export async function generateMetadata({
     title: `${data.name} Government Schemes (${data.schemes.length}+)`,
     description: `Browse ${data.schemes.length}+ verified ${data.name} government schemes, subsidies, and welfare programs with direct official portal links.`,
     alternates: {
-      canonical: `https://mahasahay.vercel.app/state/${slug}`,
+      canonical: `https://bharatsahay.vercel.app/state/${slug}`,
     },
   };
 }

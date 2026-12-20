@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "Bookmark Indian government schemes in your browser and prepare applications with a printable document checklist.",
   alternates: {
-    canonical: "https://mahasahay.vercel.app/checklist",
+    canonical: "https://bharatsahay.vercel.app/checklist",
   },
 };
 

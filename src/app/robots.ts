@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://mahasahay.vercel.app/sitemap.xml",
+    sitemap: "https://bharatsahay.vercel.app/sitemap.xml",
   };
 }

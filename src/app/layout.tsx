@@ -5,7 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mahasahay.vercel.app"),
+  metadataBase: new URL("https://bharatsahay.vercel.app"),
   title: {
     default: "BharatSahay — 5,680+ Indian Government Schemes Portal",
     template: "%s | BharatSahay",
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     "sarkari yojana",
   ],
   alternates: {
-    canonical: "https://mahasahay.vercel.app",
+    canonical: "https://bharatsahay.vercel.app",
   },
   openGraph: {
     title: "BharatSahay — National Government Schemes Discovery Portal",
     description:
       "Browse 5,680+ verified Central & State Government schemes in 12 Indian languages with direct official portal links.",
-    url: "https://mahasahay.vercel.app",
+    url: "https://bharatsahay.vercel.app",
     siteName: "BharatSahay",
     locale: "en_IN",
     type: "website",

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "Check which Central and State government schemes you qualify for in 4 quick steps across 5,680+ verified Indian schemes.",
   alternates: {
-    canonical: "https://mahasahay.vercel.app/eligibility",
+    canonical: "https://bharatsahay.vercel.app/eligibility",
   },
 };
 

@@ -22,7 +22,7 @@ export async function generateMetadata({
     title: `${data.name} Government Schemes in India (${data.schemes.length}+)`,
     description: `Explore ${data.schemes.length}+ Central and State Government of India schemes under ${data.name} with direct official application links.`,
     alternates: {
-      canonical: `https://mahasahay.vercel.app/category/${slug}`,
+      canonical: `https://bharatsahay.vercel.app/category/${slug}`,
     },
   };
 }
