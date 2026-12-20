@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getUniqueStates, getUniqueCategories } from "@/lib/schemes-server";
+import { getAllSchemes, getUniqueStates, getUniqueCategories } from "@/lib/schemes-server";
 
 export const dynamic = "force-static";
 
@@ -22,6 +22,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const schemeUrls: MetadataRoute.Sitemap = getAllSchemes()
+    .filter((s) => s.slug && s.title)
+    .slice(0, 300)
+    .map((s) => ({
+      url: `${BASE_URL}/scheme/${s.slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }));
+
   return [
     {
       url: BASE_URL,
@@ -43,5 +53,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...stateUrls,
     ...categoryUrls,
+    ...schemeUrls,
   ];
 }
