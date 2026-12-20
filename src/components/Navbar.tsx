@@ -17,7 +17,7 @@ export default function Navbar() {
         <div className="h-full w-1/3 bg-[#138808]" />
       </div>
 
-      {/* Official Government Utility Bar */}
+      {/* Official Utility Bar */}
       <div className="w-full bg-[#0B1F3A] text-white">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-[11px] font-medium tracking-wide sm:px-6">
           <div className="flex items-center gap-2">
@@ -38,42 +38,54 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Main Identity Header with Formal Navy Border */}
+      {/* Main Identity Header */}
       <div className="border-b-4 border-b-[#003366] bg-white">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
-          <div className="flex items-center gap-3.5">
-            {/* Tricolor Vertical Bar + Tricolor I + Navy NDIA Logo */}
-            <div className="flex items-center gap-3 shrink-0" aria-label="INDIA Logo">
-              <div className="flex h-12 w-1.5 flex-col overflow-hidden rounded-[1px]">
-                <div className="h-1/3 w-full bg-[#FF671F]" />
-                <div className="h-1/3 w-full bg-white border-x border-slate-200" />
-                <div className="h-1/3 w-full bg-[#046A38]" />
-              </div>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
+          <div className="flex items-center gap-3 sm:gap-4">
+            {/* Vertical Tricolor Divider */}
+            <div className="flex h-14 w-1.5 shrink-0 flex-col overflow-hidden rounded-[1px]">
+              <div className="h-1/3 w-full bg-[#FF671F]" />
+              <div className="h-1/3 w-full border-x border-slate-200 bg-white" />
+              <div className="h-1/3 w-full bg-[#046A38]" />
+            </div>
 
-              <div className="flex items-center select-none">
-                {/* Tricolor "I" */}
-                <span className="mr-[3px] flex h-8 w-5 overflow-hidden rounded-[1px] border border-slate-200">
-                  <span className="h-full w-1/3 bg-[#FF671F]" />
-                  <span className="h-full w-1/3 bg-white" />
-                  <span className="h-full w-1/3 bg-[#046A38]" />
+            {/* Government of India Style Lockup (Clean, No Checkerboard) */}
+            <div className="flex flex-col justify-center leading-tight select-none">
+              <span className="text-sm font-bold text-slate-900 sm:text-base">
+                भारत सरकार
+              </span>
+              <span className="text-xs font-extrabold tracking-wide text-slate-900 sm:text-sm">
+                GOVERNMENT
+              </span>
+              <div className="flex items-center gap-1.5">
+                <span className="text-xs font-extrabold tracking-wide text-slate-900 sm:text-sm">
+                  OF
                 </span>
-                <span className="text-[32px] font-black leading-none tracking-tight text-[#000080]">
-                  NDIA
+                <span className="flex items-center">
+                  <span className="mr-[2px] flex h-3.5 w-2.5 overflow-hidden rounded-[1px] border border-slate-200 sm:h-4 sm:w-3">
+                    <span className="h-full w-1/3 bg-[#FF671F]" />
+                    <span className="h-full w-1/3 bg-white" />
+                    <span className="h-full w-1/3 bg-[#046A38]" />
+                  </span>
+                  <span className="text-sm font-black tracking-tight text-[#000080] sm:text-base">
+                    NDIA
+                  </span>
                 </span>
               </div>
             </div>
 
-            <div className="border-l border-slate-300 pl-3.5">
-              <div className="text-xl font-extrabold leading-tight tracking-tight text-[#002855] sm:text-2xl">
+            {/* Divider + BharatSahay Portal Name */}
+            <div className="border-l border-slate-300 pl-3 sm:pl-4">
+              <div className="text-lg font-extrabold leading-tight tracking-tight text-[#002855] sm:text-2xl">
                 {t.portalName}
               </div>
-              <div className="text-xs font-semibold text-slate-600">
+              <div className="text-[11px] font-semibold text-slate-600 sm:text-xs">
                 {t.portalSub}
               </div>
             </div>
           </div>
 
-          {/* Right: Official Language Switcher */}
+          {/* Right: 12-Language Switcher */}
           <div className="flex items-center gap-2">
             <label htmlFor="lang-select" className="hidden text-xs font-bold text-[#003366] sm:inline">
               Language:
