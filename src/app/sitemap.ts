@@ -1,14 +1,35 @@
 import type { MetadataRoute } from "next";
+import { getUniqueStates, getUniqueCategories } from "@/lib/schemes-server";
 
 export const dynamic = "force-static";
 
+const BASE_URL = "https://mahasahay.vercel.app";
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+
+  const stateUrls: MetadataRoute.Sitemap = getUniqueStates().map((s) => ({
+    url: `${BASE_URL}/state/${s.slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  const categoryUrls: MetadataRoute.Sitemap = getUniqueCategories().map((c) => ({
+    url: `${BASE_URL}/category/${c.slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
   return [
     {
-      url: "https://mahasahay.vercel.app",
-      lastModified: new Date(),
+      url: BASE_URL,
+      lastModified: now,
       changeFrequency: "weekly",
       priority: 1,
     },
+    ...stateUrls,
+    ...categoryUrls,
   ];
 }
