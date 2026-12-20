@@ -92,15 +92,16 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Right: 12-Language Switcher */}
+          {/* Right: 12-Language Switcher (locked in native script) */}
           <div className="flex items-center gap-2">
             <label htmlFor="lang-select" className="hidden text-xs font-bold text-[#003366] sm:inline">
               Language:
             </label>
             <select
               id="lang-select"
+              translate="no"
               value={lang}
-              onChange={(e) = translate="no"> setLang(e.target.value as LangCode)}
+              onChange={(e) => setLang(e.target.value as LangCode)}
               className="notranslate rounded-md border-2 border-[#003366]/30 bg-slate-50 px-3 py-1.5 text-xs font-bold text-[#002855] outline-none transition focus:border-[#003366] focus:bg-white sm:text-sm"
             >
               {LANGUAGES.map((l) => (
