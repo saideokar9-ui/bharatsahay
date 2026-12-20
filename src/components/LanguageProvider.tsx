@@ -1,39 +1,38 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
-import type { Lang } from "@/data/schemes";
+import type { LangCode } from "@/data/translations";
 
 type LanguageContextType = {
-  lang: Lang;
-  toggleLang: () => void;
+  lang: LangCode;
+  setLang: (l: LangCode) => void;
 };
 
 const LanguageContext = createContext<LanguageContextType>({
   lang: "en",
-  toggleLang: () => {},
+  setLang: () => {},
 });
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLang] = useState<Lang>("en");
+  const [lang, setLangState] = useState<LangCode>("en");
 
   useEffect(() => {
-    const saved = localStorage.getItem("mahasahay_lang") as Lang | null;
-    if (saved === "en" || saved === "mr") setLang(saved);
+    const saved = localStorage.getItem("bharatsahay_lang") as LangCode | null;
+    if (saved) setLangState(saved);
   }, []);
 
-  const toggleLang = () => {
-    setLang((prev) => {
-      const next = prev === "en" ? "mr" : "en";
-      localStorage.setItem("mahasahay_lang", next);
-      return next;
-    });
+  const setLang = (l: LangCode) => {
+    setLangState(l);
+    localStorage.setItem("bharatsahay_lang", l);
   };
 
   return (
-    <LanguageContext.Provider value={{ lang, toggleLang }}>
+    <LanguageContext.Provider value={{ lang, setLang }}>
       {children}
     </LanguageContext.Provider>
   );
 }
 
-export const useLanguage = () => useContext(LanguageContext);
+export function useLanguage() {
+  return useContext(LanguageContext);
+}
