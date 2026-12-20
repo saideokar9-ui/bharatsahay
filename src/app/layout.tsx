@@ -42,6 +42,9 @@ export const metadata: Metadata = {
     description:
       "Discover Central & State Government of India schemes with direct official portal links.",
   },
+  verification: {
+    google: "XtRD5fTM6EUTwyW6eGhQZJXrtOPBAUXvyDnlxzLIaaI",
+  },
   robots: {
     index: true,
     follow: true,
