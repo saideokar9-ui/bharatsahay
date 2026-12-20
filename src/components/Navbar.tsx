@@ -42,14 +42,21 @@ export default function Navbar() {
       <div className="border-b-4 border-b-[#003366] bg-white">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-3 sm:gap-4">
+            {/* State Emblem on Far Left */}
+            <img
+              src="/emblem.svg"
+              alt="Emblem of India"
+              className="h-14 w-auto shrink-0 object-contain sm:h-16"
+            />
+
             {/* Vertical Tricolor Divider */}
-            <div className="flex h-14 w-1.5 shrink-0 flex-col overflow-hidden rounded-[1px]">
+            <div className="flex h-12 w-1.5 shrink-0 flex-col overflow-hidden rounded-[1px] sm:h-14">
               <div className="h-1/3 w-full bg-[#FF671F]" />
               <div className="h-1/3 w-full border-x border-slate-200 bg-white" />
               <div className="h-1/3 w-full bg-[#046A38]" />
             </div>
 
-            {/* Government of India Style Lockup (Clean, No Checkerboard) */}
+            {/* Government of India Lockup */}
             <div className="flex flex-col justify-center leading-tight select-none">
               <span className="text-sm font-bold text-slate-900 sm:text-base">
                 भारत सरकार
