@@ -100,11 +100,11 @@ export default function Navbar() {
             <select
               id="lang-select"
               value={lang}
-              onChange={(e) => setLang(e.target.value as LangCode)}
-              className="rounded-md border-2 border-[#003366]/30 bg-slate-50 px-3 py-1.5 text-xs font-bold text-[#002855] outline-none transition focus:border-[#003366] focus:bg-white sm:text-sm"
+              onChange={(e) = translate="no"> setLang(e.target.value as LangCode)}
+              className="notranslate rounded-md border-2 border-[#003366]/30 bg-slate-50 px-3 py-1.5 text-xs font-bold text-[#002855] outline-none transition focus:border-[#003366] focus:bg-white sm:text-sm"
             >
               {LANGUAGES.map((l) => (
-                <option key={l.code} value={l.code}>
+                <option key={l.code} value={l.code} translate="no" className="notranslate">
                   {l.label}
                 </option>
               ))}

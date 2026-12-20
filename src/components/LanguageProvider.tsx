@@ -64,6 +64,9 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   const setLang = (l: LangCode) => {
     setLangState(l);
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = l;
+    }
     localStorage.setItem("bharatsahay_lang", l);
     triggerGoogleTranslate(l);
     setTimeout(() => triggerGoogleTranslate(l), 400);
