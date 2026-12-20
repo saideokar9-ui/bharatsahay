@@ -82,7 +82,7 @@ export default function HomePage() {
                   : "border-slate-300 bg-slate-50 text-slate-700 hover:border-[#003366] hover:text-[#003366]"
               }`}
             >
-              {c.id === "all" ? t.allCategories : c.label}
+              {c.id === "all" ? t.allCategories : (t.categories[c.id] || c.label)}
             </button>
           ))}
         </div>
