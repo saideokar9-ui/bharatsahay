@@ -42,30 +42,28 @@ export default function Navbar() {
       <div className="border-b-4 border-b-[#003366] bg-white">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3.5">
-            {/* Ashoka-Inspired Chakra Emblem */}
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-[#003366] bg-slate-50 p-1">
-              <svg
-                viewBox="0 0 100 100"
-                className="h-full w-full text-[#003366]"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="3"
-                aria-label="National Portal Emblem"
-              >
-                <circle cx="50" cy="50" r="44" />
-                <circle cx="50" cy="50" r="9" fill="currentColor" />
-                {Array.from({ length: 12 }).map((_, i) => {
-                  const angle = (i * 30 * Math.PI) / 180;
-                  const x1 = 50 + 9 * Math.cos(angle);
-                  const y1 = 50 + 9 * Math.sin(angle);
-                  const x2 = 50 + 44 * Math.cos(angle);
-                  const y2 = 50 + 44 * Math.sin(angle);
-                  return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} strokeWidth="2.2" />;
-                })}
-              </svg>
+            {/* Tricolor Vertical Bar + Tricolor I + Navy NDIA Logo */}
+            <div className="flex items-center gap-3 shrink-0" aria-label="INDIA Logo">
+              <div className="flex h-12 w-1.5 flex-col overflow-hidden rounded-[1px]">
+                <div className="h-1/3 w-full bg-[#FF671F]" />
+                <div className="h-1/3 w-full bg-white border-x border-slate-200" />
+                <div className="h-1/3 w-full bg-[#046A38]" />
+              </div>
+
+              <div className="flex items-center select-none">
+                {/* Tricolor "I" */}
+                <span className="mr-[3px] flex h-8 w-5 overflow-hidden rounded-[1px] border border-slate-200">
+                  <span className="h-full w-1/3 bg-[#FF671F]" />
+                  <span className="h-full w-1/3 bg-white" />
+                  <span className="h-full w-1/3 bg-[#046A38]" />
+                </span>
+                <span className="text-[32px] font-black leading-none tracking-tight text-[#000080]">
+                  NDIA
+                </span>
+              </div>
             </div>
 
-            <div>
+            <div className="border-l border-slate-300 pl-3.5">
               <div className="text-xl font-extrabold leading-tight tracking-tight text-[#002855] sm:text-2xl">
                 {t.portalName}
               </div>
