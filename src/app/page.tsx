@@ -69,8 +69,8 @@ export default function HomePage() {
   return (
     <div className="space-y-8">
       {/* Government Hero Section */}
-      <section className="rounded-xl border border-slate-300 bg-white p-6 shadow-sm sm:p-8">
-        <span className="inline-block rounded bg-[#003366]/10 px-3 py-1 text-xs font-bold text-[#003366]">
+      <section className="rounded-lg border border-slate-300 border-l-4 border-l-[#FF9933] bg-white p-6 shadow-sm sm:p-8">
+        <span className="inline-flex items-center gap-2 rounded border border-[#003366]/20 bg-[#F0F4F8] px-3 py-1 text-xs font-bold text-[#003366]">
           {t.heroBadge}
         </span>
         <h1 className="mt-3 text-2xl font-extrabold tracking-tight text-[#002855] sm:text-4xl">
